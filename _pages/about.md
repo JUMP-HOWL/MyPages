@@ -40,12 +40,22 @@ I am **Junhao Gong** (龚俊豪), a PhD student at the [**Smart Sensing and Robo
 
 ## Research Interests
 
-I aim to become a full-stack robotics engineer, building robotic systems that connect sensing, manipulation, control, hardware integration, and real-world deployment. My current research focuses on tactile perception and contact-rich robotic manipulation:
+I aim to become a full-stack robotics engineer, building robotic systems that connect sensing, manipulation, control, hardware integration, and real-world deployment. My research focuses on tactile perception and tactile-guided dexterous manipulation:
 
-- **Tactile Perception**: Developing tactile sensing methods that help robots perceive contact, force, and material interactions
-- **Tactile-guided Manipulation**: Using tactile feedback to improve grasping, suction-based manipulation, and other contact-rich robot operations
+- **Tactile Perception**: Designing and integrating multimodal tactile sensors (visuotactile, ultrasound, moiré, proximity) that let robots perceive contact, force, and material properties
+- **Tactile-guided Dexterous Manipulation**: Learning contact-rich manipulation policies for dexterous hands from human demonstrations, with reinforcement learning in simulation and deployment on real robots
+- **Tactile Simulation**: Physics-based tactile simulation for scalable policy learning and sim-to-real transfer
 
-## Internship
+## Experience
 
-- **Robotic Manipulation Intern**, **Sharpa** (Mar. 2026 - Present)<br>
-  Working on in-hand manipulation for robotic hands.
+- **Intern**, **Xspark AI**, Shenzhen (Aug. 2026 - Present)<br>
+  Tactile dexterous manipulation.
+
+- **Intern**, **Sharpa**, Shanghai (Mar. 2026 - Jul. 2026)<br>
+  Reinforcement learning for in-hand manipulation.
+
+## Honors & Service
+
+- 1st place, DexGraspMotion Challenge, ECCV 2026 DexHAND Workshop
+- National Scholarship for Graduate Students (2026)
+- Reviewer for IEEE RA-L, IEEE ICRA, and IEEE/RSJ IROS

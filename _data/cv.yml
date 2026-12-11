@@ -3,7 +3,7 @@ cv:
   label: PhD Student in Robotics
   email: gongjh24@mails.tsinghua.edu.cn
   image: ""
-  summary: I aim to become a full-stack robotics engineer. My current research focuses on tactile perception and contact-rich robotic manipulation.
+  summary: I aim to become a full-stack robotics engineer. My research focuses on tactile perception and tactile-guided dexterous manipulation.
 
   address:
     city: Shenzhen
@@ -36,12 +36,30 @@ cv:
           - Full-stack Robotics Engineering
           - Tactile Perception
           - Contact-rich Manipulation
-          - Tactile-guided Manipulation
+          - Tactile-guided Dexterous Manipulation
+          - Learning from Human Demonstrations
+          - Tactile Simulation
           - Robotic End Effectors
 
     Experience:
-      - company: Sharpa
-        position: Robotic Manipulation Intern
-        start_date: Mar. 2026
+      - company: Xspark AI
+        position: Intern
+        location: Shenzhen, China
+        start_date: Aug. 2026
         end_date: Present
-        summary: Working on in-hand manipulation for robotic hands.
+        summary: Tactile dexterous manipulation.
+
+      - company: Sharpa
+        position: Intern
+        location: Shanghai, China
+        start_date: Mar. 2026
+        end_date: Jul. 2026
+        summary: Reinforcement learning for in-hand manipulation.
+
+    Honors and Patents:
+      - bullet: "1st place, DexGraspMotion Challenge, ECCV 2026 DexHAND Workshop"
+      - bullet: "National Scholarship for Graduate Students, 2026"
+      - bullet: "Invention patent CN120352054B: ultrasound-augmented tactile sensing (first student inventor)"
+
+    Academic Service:
+      - bullet: "Reviewer for IEEE RA-L, IEEE ICRA, and IEEE/RSJ IROS"
