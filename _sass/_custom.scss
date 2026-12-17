@@ -1,361 +1,255 @@
-/*******************************************************************************
- * Custom styles for improved visual appearance
- ******************************************************************************/
-
-// Override theme colors with modern palette
+// Monochrome typography and controls. Photos and figures keep their original colors.
 :root {
-  // Sky blue theme
-  --global-theme-color: #0ea5e9; // Sky blue
-  --global-hover-color: #0284c7; // Darker sky blue on hover
-
-  // Improved text colors
-  --global-text-color: #1f2937; // Darker, more readable
-  --global-text-color-light: #6b7280; // Better contrast
-
-  // Card and background improvements
-  --global-card-bg-color: #ffffff;
-  --global-bg-color: #f9fafb; // Subtle background
-
-  // Better dividers
-  --global-divider-color: rgba(0, 0, 0, 0.08);
+  --global-bg-color: #fff;
+  --global-card-bg-color: #fff;
+  --global-text-color: #222;
+  --global-text-color-light: #606060;
+  --global-theme-color: #111;
+  --global-hover-color: #555;
+  --global-highlight-color: #111;
+  --global-divider-color: #dedede;
+  --global-footer-bg-color: #fff;
+  --global-footer-text-color: #606060;
+  --global-footer-link-color: #111;
+  accent-color: #111;
 }
 
-// ============================================================================
-// PUBLICATION IMPROVEMENTS
-// ============================================================================
-
-.publications {
-  ol.bibliography {
-    li {
-      // Better spacing and card effect
-      margin-bottom: 2rem;
-      padding: 1.5rem;
-      background: white;
-      border-radius: 8px;
-      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
-      transition: all 0.3s ease;
-
-      &:hover {
-        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
-        transform: translateY(-2px);
-      }
-
-      // Fix preview image white border issue
-      .preview {
-        img {
-          border-radius: 6px;
-          border: none !important; // Remove white border
-          box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
-          background: transparent !important; // Remove white background
-          padding: 0 !important; // Remove padding that causes white space
-          object-fit: cover; // Better image fitting
-        }
-      }
-
-      // Clean up abbreviation badges
-      .abbr {
-        abbr {
-          font-size: 0.75rem;
-          font-weight: 600;
-          padding: 0.35rem 0.65rem;
-          border-radius: 4px;
-          background-color: var(--global-theme-color) !important;
-          color: white !important;
-          text-transform: uppercase;
-          letter-spacing: 0.5px;
-
-          a {
-            color: white !important;
-            text-decoration: none;
-          }
-        }
-      }
-
-      // Improve title styling
-      .title {
-        font-size: 1.1rem;
-        font-weight: 600;
-        color: var(--global-text-color);
-        margin-bottom: 0.5rem;
-        line-height: 1.4;
-      }
-
-      // Better author styling
-      .author {
-        font-size: 0.9rem;
-        color: var(--global-text-color-light);
-        margin-bottom: 0.3rem;
-
-        em {
-          color: #000000 !important; // Black color
-          font-weight: 700 !important; // Bold
-          font-style: normal !important; // Not italic
-          text-decoration: none !important; // No underline
-        }
-      }
-
-      // Improve periodical (journal/conference) styling
-      .periodical {
-        font-size: 0.85rem;
-        color: var(--global-text-color-light);
-        font-style: italic;
-        margin-bottom: 0.3rem;
-
-        // Style for note field (e.g., "Cover Article")
-        &:last-of-type {
-          font-weight: 700;
-          color: #000000;
-          font-style: normal;
-        }
-      }
-
-      .tech-stack-tags {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 0.26rem;
-        margin: 0.38rem 0 0.18rem;
-
-        .tech-stack-tag {
-          --tag-color: #0369a1;
-          --tag-bg: #eef7ff;
-          --tag-border: rgba(3, 105, 161, 0.18);
-
-          display: inline-flex;
-          align-items: center;
-          border: 1px solid var(--tag-border);
-          border-radius: 999px;
-          background: var(--tag-bg);
-          color: var(--tag-color);
-          font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-          font-size: 0.6rem;
-          font-weight: 700;
-          letter-spacing: 0.015em;
-          line-height: 1.25;
-          padding: 0.1rem 0.36rem;
-          white-space: nowrap;
-
-          &:nth-child(2) {
-            --tag-color: #0f766e;
-            --tag-bg: #ecfdf7;
-            --tag-border: rgba(15, 118, 110, 0.18);
-          }
-
-          &:nth-child(3) {
-            --tag-color: #7c2d12;
-            --tag-bg: #fff7ed;
-            --tag-border: rgba(124, 45, 18, 0.16);
-          }
-
-          &:nth-child(4) {
-            --tag-color: #7e22ce;
-            --tag-bg: #faf5ff;
-            --tag-border: rgba(126, 34, 206, 0.16);
-          }
-
-          &:nth-child(5) {
-            --tag-color: #be123c;
-            --tag-bg: #fff1f2;
-            --tag-border: rgba(190, 18, 60, 0.16);
-          }
-        }
-      }
-
-      // ========================================================================
-      // FIX MESSY BUTTONS - Make them clean text links
-      // ========================================================================
-      .links {
-        margin-top: 0.5rem !important;
-        display: flex;
-        flex-wrap: wrap;
-        gap: 0.75rem; // Spacing between links
-        font-size: 0.85rem; // Same size as periodical
-
-        a.btn {
-          // Text link style instead of button
-          color: var(--global-theme-color) !important;
-          text-decoration: none !important;
-          font-weight: 400 !important;
-          padding: 0 !important;
-          border: none !important;
-          background: none !important;
-          box-shadow: none !important;
-          transition: all 0.2s ease;
-
-          &:hover {
-            color: var(--global-hover-color) !important;
-            text-decoration: underline !important;
-            transform: none !important;
-            box-shadow: none !important;
-            background: none !important;
-          }
-
-          // Add separator between links
-          &:not(:last-child)::after {
-            content: " |";
-            color: var(--global-text-color-light);
-            margin-left: 0.75rem;
-            text-decoration: none;
-          }
-        }
-
-        // Award button special styling (keep as badge)
-        a.award.btn {
-          background: #fef3c7 !important;
-          border: 1px solid #fbbf24 !important;
-          color: #92400e !important;
-          padding: 0.25rem 0.65rem !important;
-          border-radius: 4px;
-          font-weight: 500;
-
-          &::after {
-            content: none !important; // No separator for award badge
-          }
-
-          &:hover {
-            background: #fbbf24 !important;
-            border-color: #f59e0b !important;
-            color: white !important;
-            text-decoration: none !important;
-          }
-        }
-      }
-
-      // Better badges styling
-      .badges {
-        margin-top: 0.75rem;
-        display: flex;
-        gap: 0.5rem;
-        align-items: center;
-
-        span,
-        a {
-          display: inline-flex;
-          align-items: center;
-        }
-      }
-    }
-  }
-
-  // Better group headers
-  h2.bibliography {
-    color: var(--global-theme-color);
-    font-weight: 600;
-    font-size: 1.3rem;
-    margin-top: 2.5rem;
-    margin-bottom: 1.5rem;
-    padding-top: 1rem;
-    padding-bottom: 0.5rem;
-    border-top: 2px solid var(--global-theme-color);
-    border-bottom: none;
-    text-align: left; // Change from right to left
-  }
+::selection {
+  background: #222;
+  color: white;
 }
 
-// ============================================================================
-// PROFILE SECTION IMPROVEMENTS
-// ============================================================================
-
-.profile {
-  img {
-    border-radius: 8px;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-    transition:
-      transform 0.3s ease,
-      box-shadow 0.3s ease;
-
-    &:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
-    }
-  }
+body {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-weight: 400;
+  line-height: 1.65;
 }
 
-// ============================================================================
-// NEWS SECTION IMPROVEMENTS
-// ============================================================================
-
-.news {
-  table {
-    tr {
-      transition: background-color 0.2s ease;
-
-      &:hover {
-        background-color: rgba(37, 99, 235, 0.05);
-      }
-    }
-
-    th {
-      color: var(--global-theme-color);
-      font-weight: 600;
-      font-size: 0.85rem;
-    }
-
-    td {
-      font-size: 0.9rem;
-      line-height: 1.5;
-    }
-  }
+#progress {
+  display: none;
 }
 
-// ============================================================================
-// NAVBAR IMPROVEMENTS
-// ============================================================================
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid #222;
+  outline-offset: 3px;
+}
+
+.navbar,
+.navbar .dropdown-menu,
+.post img,
+.post .badge {
+  box-shadow: none !important;
+  border-radius: 0 !important;
+}
 
 .navbar {
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1) !important;
-  background-color: #ffffff !important; // Solid white background, not transparent
-  opacity: 1 !important; // Override the 0.95 opacity from _navbar.scss
+  opacity: 1;
+  font-size: 0.92rem;
+
+  .nav-item + .nav-item {
+    margin-left: 0.75rem;
+  }
+
+  .nav-item.active > .nav-link,
+  .nav-link:hover {
+    text-decoration: underline !important;
+    text-underline-offset: 0.35em;
+  }
+
+  .dropdown-item:hover {
+    background: #f4f4f4;
+  }
 }
 
-// ============================================================================
-// GENERAL IMPROVEMENTS
-// ============================================================================
-
-// Hide progress bar completely
-#progress {
-  display: none !important;
-}
-
-// Better page background and fix navbar overlap
-body {
-  background-color: var(--global-bg-color);
-  padding-top: 70px !important; // Add padding to prevent content from hiding under fixed navbar
-}
-
-// Improve about page layout
 .post {
+  .post-title,
   h2 {
-    color: var(--global-theme-color);
     font-weight: 600;
-    margin-top: 2rem;
-    margin-bottom: 1rem;
-    font-size: 1.5rem;
+    letter-spacing: -0.025em;
+    color: #111;
+  }
+
+  .post-title {
+    font-size: clamp(2.5rem, 5vw, 3.5rem);
+    margin-bottom: 0.25rem;
+  }
+
+  .desc {
+    color: var(--global-text-color-light);
+    margin-bottom: 2rem;
+  }
+
+  h2 {
+    margin: 2rem 0 0.9rem;
+    font-size: 1.65rem;
   }
 
   ul {
+    padding-left: 1.25rem;
+
     li {
-      margin-bottom: 0.5rem;
-      line-height: 1.6;
+      margin-bottom: 0.65rem;
+    }
+  }
+
+  p a,
+  .news a {
+    text-decoration: underline;
+    text-decoration-color: #aaa;
+    text-underline-offset: 0.2em;
+
+    &:hover {
+      text-decoration-color: #111;
     }
   }
 }
 
-// Better social icons
-.social {
-  a {
-    transition: all 0.2s ease;
+.profile {
+  &.float-right {
+    margin: 0 0 1.5rem 2.5rem;
+  }
 
-    &:hover {
-      transform: translateY(-2px);
+  .more-info {
+    font: inherit;
+    font-size: 0.875rem;
+    text-align: center;
+
+    p {
+      display: block;
+      color: #555;
+      overflow-wrap: anywhere;
     }
   }
 
-  // Social icons styling
   .contact-icons {
-    margin-top: 0.5rem;
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    font-size: 1.35rem;
 
-    a {
-      margin: 0 0.3rem; // Spacing between icons
+    a:hover {
+      opacity: 0.6;
     }
+  }
+}
+
+.news table {
+  th,
+  td {
+    padding: 0.45rem 0;
+    font-size: 0.92rem;
+    line-height: 1.55;
+  }
+
+  th {
+    color: #606060;
+    white-space: nowrap;
+    padding-right: 1rem;
+  }
+}
+
+.bibsearch-form-input {
+  border: 1px solid #aaa;
+  border-radius: 0;
+  box-shadow: none;
+
+  &:focus {
+    outline: 1px solid #111;
+  }
+}
+
+.publications {
+  margin-top: 1rem;
+
+  h2.bibliography {
+    text-align: left;
+    color: #111;
+    border: 0;
+    padding: 0;
+  }
+
+  ol.bibliography > li {
+    margin: 0;
+    padding: 1.5rem 0;
+    border-top: 1px solid var(--global-divider-color);
+    line-height: 1.5;
+
+    figure {
+      margin: 0;
+    }
+
+    .publication-thumbnail {
+      padding-top: 0.2rem;
+    }
+
+    .title {
+      font-size: 1.1rem;
+      font-weight: 600;
+      line-height: 1.35;
+      margin-bottom: 0.45rem;
+    }
+
+    .author,
+    .periodical,
+    .periodical em {
+      color: #555;
+      font-size: 0.91rem;
+    }
+
+    .author em {
+      text-decoration: none;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-top: 0.6rem;
+
+      a.btn {
+        margin: 0;
+        padding: 0;
+        background: transparent;
+        border: 0;
+        box-shadow: none;
+        font-size: 0.83rem;
+        font-weight: 500;
+        text-transform: none;
+        text-decoration: underline;
+        text-underline-offset: 0.22em;
+        text-decoration-color: #aaa;
+
+        &:hover {
+          text-decoration-color: #111;
+          box-shadow: none;
+        }
+      }
+    }
+  }
+}
+
+footer {
+  border-top: 1px solid var(--global-divider-color);
+}
+
+@media (max-width: 575.98px) {
+  .navbar .nav-item + .nav-item {
+    margin-left: 0;
+  }
+
+  .profile.float-right {
+    float: none !important;
+    max-width: 13rem;
+    margin: 0 auto 2rem;
+  }
+
+  .post-header {
+    text-align: center;
+  }
+
+  .publications ol.bibliography > li .publication-thumbnail {
+    max-width: 18rem;
+    margin-bottom: 1rem;
   }
 }

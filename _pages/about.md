@@ -40,11 +40,7 @@ I am **Junhao Gong** (龚俊豪), a PhD student at the [**Smart Sensing and Robo
 
 ## Research Interests
 
-I aim to become a full-stack robotics engineer, building robotic systems that connect sensing, manipulation, control, hardware integration, and real-world deployment. My research focuses on tactile perception and tactile-guided dexterous manipulation:
-
-- **Tactile Perception**: Designing and integrating multimodal tactile sensors (visuotactile, ultrasound, moiré, proximity) that let robots perceive contact, force, and material properties
-- **Tactile-guided Dexterous Manipulation**: Learning contact-rich manipulation policies for dexterous hands from human demonstrations, with reinforcement learning in simulation and deployment on real robots
-- **Tactile Simulation**: Physics-based tactile simulation for scalable policy learning and sim-to-real transfer
+I aim to become a full-stack robotics engineer, building robotic systems that connect sensing, manipulation, control, hardware integration, and real-world deployment. My research focuses on tactile perception and tactile-guided dexterous manipulation.
 
 ## Experience
 
