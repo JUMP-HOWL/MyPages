@@ -12,9 +12,16 @@
   
   <!-- Visitor Counter -->
   {% if site.clustrmaps.enabled and site.clustrmaps.src %}
-    <!-- ClustrMaps Widget -->
-    <div style="margin-top: 20px; text-align: center;">
-      <script type="text/javascript" id="clustrmaps" src="{{ site.clustrmaps.src }}"></script>
+    <!-- MapMyVisitors Widget -->
+    <div style="margin: 20px auto 0; max-width: 360px; text-align: center;">
+      <iframe
+        id="mapmyvisitors"
+        title="Visitor map"
+        src="{{ '/assets/html/visitor-map/' | relative_url }}"
+        sandbox="allow-scripts allow-top-navigation-by-user-activation"
+        style="display: block; width: 100%; height: 216px; border: 0;"
+      ></iframe>
+      <a href="https://mapmyvisitors.com/web/1c325" target="_blank" rel="noopener">Visitor statistics</a>
     </div>
   {% elsif site.statcounter.enabled and site.statcounter.project_id %}
     <!-- Statcounter Code -->

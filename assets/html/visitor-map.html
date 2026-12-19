@@ -1,0 +1,22 @@
+---
+layout: null
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests" />
+    <title>Visitor map</title>
+    <style>
+      body {
+        margin: 0;
+        overflow: hidden;
+      }
+    </style>
+  </head>
+  <body>
+    {% comment %}Keep the widget's dynamic script execution isolated from the main site's CSP.{% endcomment %}
+    <script id="mapmyvisitors" src="{{ site.clustrmaps.src | escape }}"></script>
+  </body>
+</html>

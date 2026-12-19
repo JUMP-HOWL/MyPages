@@ -103,12 +103,12 @@ statcounter:
   security_code: 70c033a8 # your Statcounter security code
   invisible: false # set to true for invisible counter (recommended for professional sites)
 
-# ClustrMaps configuration (https://clustrmaps.com/)
+# MapMyVisitors configuration (https://mapmyvisitors.com/)
 # After signing up and adding your site, you'll get a widget code
-# Extract the src value from the script tag (e.g., //clustrmaps.com/map_v2.js?d=XXXX&cl=ffffff&w=a)
+# Extract the src value from the script tag (e.g., https://mapmyvisitors.com/map.js?d=XXXX&cl=ffffff&w=a)
 clustrmaps:
-  enabled: true # set to true to enable ClustrMaps
-  src: //mapmyvisitors.com/map.js?d=xplCUW5soKfDvf70OxRI2hY2huSmIXYF6pfWNCQFyXo&cl=ffffff&w=a # your ClustrMaps widget src
+  enabled: true # set to true to enable MapMyVisitors
+  src: https://mapmyvisitors.com/map.js?d=xplCUW5soKfDvf70OxRI2hY2huSmIXYF6pfWNCQFyXo&cl=ffffff&w=a # your MapMyVisitors widget src
 
 # -----------------------------------------------------------------------------
 # Blog
