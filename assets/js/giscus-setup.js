@@ -9,7 +9,7 @@ function determineGiscusTheme() {
 
   let giscusAttributes = {
     src: "https://giscus.app/client.js",
-    "data-repo": "JUMP-HOWL/MyPages",
+    "data-repo": "Junhao-Gong/MyPages",
     "data-repo-id": "",
     "data-category": "Comments",
     "data-category-id": "",
